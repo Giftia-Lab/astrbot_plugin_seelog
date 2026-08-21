@@ -1,0 +1,21 @@
+{
+  "admin_only_levels": {
+    "description": "需管理员权限的日志级别",
+    "type": "list",
+    "options": [
+      "DEBUG",
+      "INFO",
+      "WARNING",
+      "ERROR",
+      "CRITICAL"
+    ],
+    "default": [],
+    "hint": "在此列表中的日志级别仅管理员可查看（如选择 ERROR、CRITICAL）。留空表示所有级别对所有人开放。"
+  },
+  "max_lines_limit": {
+    "description": "单次返回最大行数上限",
+    "type": "int",
+    "default": 100,
+    "hint": "限制模型单次最多可获取的日志行数（默认 100）"
+  }
+}
