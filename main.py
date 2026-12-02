@@ -297,7 +297,7 @@ class SeeLogPlugin(Star):
         before_lines: int = 0,
         after_lines: int = 0,
     ) -> str:
-        """查询 Bot 系统的运行日志。
+        """查询自身的运行日志。
         支持三种查询模式：
         1. 最新日志查询：默认模式，从末尾向前查询最新的若干行（正序返回）。
         2. 关键词与级别过滤：指定 keyword 或 level，检索相关日志。
